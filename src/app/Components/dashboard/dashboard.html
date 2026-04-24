@@ -1,0 +1,37 @@
+<div class="container mt-5">
+  <h2 class="text-center mb-4 text-dark-secondary">Link Dashboard</h2>
+  <div class="container mt-3">
+    <!-- Navbar Tabs -->
+    <ul class="nav nav-tabs">
+      @for (dept of departments; track $index) {
+      <li class="nav-item">
+        <a class="nav-link" [class.active]="dept === selectedDept()" (click)="changeDepartment(dept)">
+          {{ dept }}
+        </a>
+      </li>
+      }
+    </ul>
+
+    <div class="display mt-4">
+      <div class="row row-cols-2 ">
+        @if (filteredData().length === 0) {
+        <p>No data found for {{ selectedDept() }}</p>
+        } @else {
+        @for (cat of filteredData(); track $index) {
+        <div class="card mb-3 p-3">
+          <h5 class="text-primary">{{ cat.category }} ({{ selectedDept() }})</h5>
+          <div class="innerElement overflow-y-auto d-flex flex-wrap row-cols-1 gap-3 mt-2 ">
+
+            @for (link of cat.links; track $index) {
+            <button class="btn btn-outline-dark" (click)="openLink(link.url)">
+              <i class="bi bi-box-arrow-up-right"></i> {{ link.name }}
+            </button>
+
+            }
+          </div>
+        </div>
+        }
+        }
+      </div>
+    </div>
+  </div>

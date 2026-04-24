@@ -1,0 +1,34 @@
+body {
+  background-color: #f8f9fa;
+}
+.card {
+  border-radius: 10px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+
+ .nav-link {
+  cursor: pointer;
+  
+}
+
+
+.card {
+  border-radius: 10px;
+  justify-content: space-between;
+  width:40%;
+  margin-left:80px ;
+  position: relative;
+}
+
+.innerElement{
+  max-height: 320px;
+
+}

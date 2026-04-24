@@ -1,0 +1,526 @@
+[
+  {
+    "category": "Social Media",
+    "department": "CSE",
+    "links": [
+      {
+        "name": "CSE Facebook",
+        "url": "https://facebook.com/cse"
+      },
+      {
+        "name": "CSE Instagram",
+        "url": "https://instagram.com/cse"
+      },
+      {
+        "name": "CSE SnapChat",
+        "url": "https://www.snapchat.com/cse"
+      },
+      {
+        "name": "CSE Thread",
+        "url": "https://www.threads.com/cse"
+      },
+      {
+        "name": "CSE WhatsApp",
+        "url": "https://web.whatsapp.com/cse"
+      },
+      {
+        "name": "CSE Facebook",
+        "url": "https://facebook.com/cse"
+      },
+      {
+        "name": "CSE Instagram",
+        "url": "https://instagram.com/cse"
+      },
+      {
+        "name": "CSE SnapChat",
+        "url": "https://www.snapchat.com/cse"
+      },
+      {
+        "name": "CSE Thread",
+        "url": "https://www.threads.com/cse"
+      },
+      {
+        "name": "CSE WhatsApp",
+        "url": "https://web.whatsapp.com/cse"
+      },
+      {
+        "name": "CSE Facebook",
+        "url": "https://facebook.com/cse"
+      },
+      {
+        "name": "CSE Instagram",
+        "url": "https://instagram.com/cse"
+      },
+      {
+        "name": "CSE SnapChat",
+        "url": "https://www.snapchat.com/cse"
+      },
+      {
+        "name": "CSE Thread",
+        "url": "https://www.threads.com/cse"
+      },
+      {
+        "name": "CSE WhatsApp",
+        "url": "https://web.whatsapp.com/cse"
+      },
+      {
+        "name": "CSE Thread",
+        "url": "https://www.threads.com/cse"
+      },
+      {
+        "name": "CSE WhatsApp",
+        "url": "https://web.whatsapp.com/cse"
+      }
+    ]
+  },
+  {
+    "category": "Social Media",
+    "department": "MECH",
+    "links": [
+      {
+        "name": "MECH Facebook",
+        "url": "https://facebook.com/mech"
+      },
+      {
+        "name": "MECH Instagram",
+        "url": "https://instagram.com/mech"
+      }
+    ]
+  },
+  {
+    "category": "Social Media",
+    "department": "CIVIL",
+    "links": [
+      {
+        "name": "CIVIL Instagram",
+        "url": "https://instagram.com/mech"
+      },
+      {
+        "name": "CIVIL SnapChat",
+        "url": "https://www.snapchat.com/mech"
+      }
+    ]
+  },
+  {
+    "category": "Social Media",
+    "department": "AERO",
+    "links": [
+      {
+        "name": "AERO Facebook",
+        "url": "https://facebook.com/aero"
+      },
+      {
+        "name": "AERO SnapChat",
+        "url": "https://www.snapchat.com/aero"
+      }
+    ]
+  },
+  {
+    "category": "News",
+    "department": "CSE",
+    "links": [
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      },
+      {
+        "name": "CSE Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CSE Journal",
+        "url": "https://csejournal.com"
+      }
+    ]
+  },
+  {
+    "category": "News",
+    "department": "MECH",
+    "links": [
+      {
+        "name": "MECH Times",
+        "url": "https://timesofindia.com/mech"
+      },
+      {
+        "name": "MECH Journal",
+        "url": "https://mechjournal.com"
+      }
+    ]
+  },
+  {
+    "category": "News",
+    "department": "CIVIL",
+    "links": [
+      {
+        "name": "CIVIL Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "CIVIL Journal",
+        "url": "https://csejournal.com"
+      }
+    ]
+  },
+  {
+    "category": "News",
+    "department": "AERO",
+    "links": [
+      {
+        "name": "AERO Times",
+        "url": "https://timesofindia.com/cse"
+      },
+      {
+        "name": "AERO Journal",
+        "url": "https://csejournal.com"
+      }
+    ]
+  },
+  {
+    "category": "Information",
+    "department": "CSE",
+    "links": [
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      },
+      {
+        "name": "CSE WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CSE Google News",
+        "url": "https://news.google.com/"
+      }
+    ]
+  },
+  {
+    "category": "Information",
+    "department": "MECH",
+    "links": [
+      {
+        "name": "MECH WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "MECH Google News",
+        "url": "https://news.google.com/"
+      }
+    ]
+  },
+  {
+    "category": "Information",
+    "department": "CIVIL",
+    "links": [
+      {
+        "name": "CIVIL WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "CIVIL Google News",
+        "url": "https://news.google.com/"
+      }
+    ]
+  },
+  {
+    "category": "Information",
+    "department": "AERO",
+    "links": [
+      {
+        "name": "AERO WikiPedia",
+        "url": "https://www.wikipedia.org/"
+      },
+      {
+        "name": "AERO Google News",
+        "url": "https://news.google.com/"
+      }
+    ]
+  },
+  {
+    "category": "Sports",
+    "department": "CSE",
+    "links": [
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      },
+      {
+        "name": "CSE Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CSE Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      }
+    ]
+  },
+  {
+    "category": "Sports",
+    "department": "MECH",
+    "links": [
+      {
+        "name": "MECH Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "MECH Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      }
+    ]
+  },
+  {
+    "category": "Sports",
+    "department": "CIVIL",
+    "links": [
+      {
+        "name": "CIVIL Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "CIVIL Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      }
+    ]
+  },
+  {
+    "category": "Sports",
+    "department": "AERO",
+    "links": [
+      {
+        "name": "AERO Sony Sports",
+        "url": "https://www.sonysportsnetwork.com/"
+      },
+      {
+        "name": "AERO Star Sports",
+        "url": "https://www.hotstar.com/in/channels/star-sports-1"
+      }
+    ]
+  }
+]
